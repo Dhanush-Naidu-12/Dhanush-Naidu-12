@@ -20,7 +20,7 @@ I am an Electronics & Communication Engineering student with a passion for build
 *A web-based UI creation platform featuring an interactive canvas, real-time collaboration, and AI-powered design assistance.*
 *   **Tech:** Next.js, Convex
 
-### [AI Voice Generator](https://github.com/yourusername/project-link)
+### [AI Voice Generator]((https://github.com/Dhanush-Naidu-12/resonance))
 *An AI-powered platform for seamless text-to-speech generation and voice cloning.*
 *   **Tech:** Next.js, Prisma
 
