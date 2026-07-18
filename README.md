@@ -1,16 +1,67 @@
-## Hi there 👋
+# Hi there, I'm Dhanush Naidu Peddapothu! 👋
 
-<!--
-**Dhanush-Naidu-12/Dhanush-Naidu-12** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an Electronics & Communication Engineering student with a passion for building at the intersection of hardware engineering and full-stack software development. Whether it’s firmware for embedded systems or scalable web applications, I enjoy solving complex problems through clean and architectural code.
 
-Here are some ideas to get you started:
+## 🛠 Tech Stack
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | JavaScript, Python, C, C++ |
+| **Frontend** | React, Next.js, Tailwind CSS |
+| **Backend/DB** | Prisma, Convex |
+| **Hardware** | ESP32, Embedded Systems |
+| **Tools** | Git, GitHub |
+
+---
+
+## 🚀 Featured Projects
+
+### [AI Sketch To Design](https://github.com/yourusername/project-link)
+*A web-based UI creation platform featuring an interactive canvas, real-time collaboration, and AI-powered design assistance.*
+*   **Tech:** Next.js, Convex
+
+### [AI Voice Generator](https://github.com/yourusername/project-link)
+*An AI-powered platform for seamless text-to-speech generation and voice cloning.*
+*   **Tech:** Next.js, Prisma
+
+### [Personal Portfolio](https://github.com/yourusername/project-link)
+*A responsive portfolio site showcasing engineering projects and technical expertise.*
+*   **Tech:** React, Tailwind CSS, Vite
+
+---
+
+## 💼 Experience
+
+**Embedded Systems Intern** | *Datavalley India Pvt. Ltd.*
+*   Developed firmware for ESP32 microcontrollers using C/C++.
+*   Focused on sensor integration and real-time data processing.
+
+---
+
+## 🎓 Education & Certifications
+
+*   **B.Tech in Electronics & Communication Engineering** | Rajeev Gandhi Memorial College of Engineering and Technology
+*   **Certifications:**
+    *   Azure AI (Microsoft)
+    *   Oracle Cloud Infrastructure (Oracle)
+    *   Introduction to Cybersecurity (IBM)
+    *   Quantum Fundamentals (Qubitech)
+    *   Gen AI 101 (Nasscom)
+
+---
+
+## 🏆 Achievements
+
+*   **Second Place**, Hackathon
+*   **Top Placement**, Line Following Algorithms Competition (IIT Bombay)
+
+---
+
+## 📫 Let's Connect
+
+*   **Email:** saidhanush142@gmail.com
+*   **LinkedIn:** [Your Profile Link]
+*   **Website:** [Your Portfolio Link]
+
+---
+*Last updated: July 2026*
