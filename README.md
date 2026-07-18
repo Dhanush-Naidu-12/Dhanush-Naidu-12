@@ -60,7 +60,7 @@ I am an Electronics & Communication Engineering student with a passion for build
 ## 📫 Let's Connect
 
 *   **Email:** saidhanush142@gmail.com
-*   **LinkedIn:** [Your Profile Link]
+*   **LinkedIn:** www.linkedin.com/in/p-dhanush-naidu
 *   **Website:** [Your Portfolio Link]
 
 ---
