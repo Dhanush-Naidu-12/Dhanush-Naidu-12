@@ -26,7 +26,7 @@ I am an Electronics & Communication Engineering student with a passion for build
 
 ### [Personal Portfolio](https://github.com/yourusername/project-link)
 *A responsive portfolio site showcasing engineering projects and technical expertise.*
-*   **Tech:** React, Tailwind CSS, Vite
+*   **Tech:** React, Tailwind CSS, NextJs
 
 ---
 
